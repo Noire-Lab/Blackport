@@ -1,0 +1,125 @@
+{
+  "title": "BLACK PORT COMPANY",
+  "description": "International freight transportation",
+  "underDescription": "We will deliver any goods to the right destination!",
+  "introSectionList": {
+    "1": "Transportation by all types of transport",
+    "2": "Brokerage services",
+    "3": "Over 800 tons delivered monthly"
+  },
+  "priceButton": "View shipping cost",
+  "connectButton": "Contact us",
+  "calculatePriceButton": "Calculate shipping cost",
+  "becomePartners": "Become our partner",
+  "ourClients": "Our clients and partners",
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "reviews": "Reviews",
+    "contacts": "Contacts"
+  },
+  "services": {
+    "groupedCargo": {
+      "title": "Consolidated cargo transportation",
+      "description": "We deliver small and valuable cargo across Ukraine and worldwide, ensuring safety and integrity."
+    },
+    "storage": {
+      "title": "Warehouse storage",
+      "description": "Secure storage with guaranteed safety and accessibility."
+    },
+    "roadTransport": {
+      "title": "Road transportation",
+      "description": "Delivery of all types of cargo via roads in Ukraine and globally — fast and safe."
+    },
+    "seaRailAir": {
+      "title": "Sea, rail, and air transport",
+      "description": "Reliable solutions for long-distance shipping."
+    },
+    "customs": {
+      "title": "Customs services",
+      "description": "Comprehensive support with documentation for quick customs clearance."
+    },
+    "consulting": {
+      "title": "Customs consulting",
+      "description": "Expert advice for smooth cargo delivery through customs."
+    }
+  },
+  "advantages": {
+    "title": "Our advantages",
+    "list": {
+      "1": {
+        "title": "Turnkey solutions",
+        "description": "We handle all stages of transportation — from documentation and customs to loading and delivery."
+      },
+      "2": {
+        "title": "Fast and reliable delivery times",
+        "description": "Optimized routes and multimodal solutions help reduce transportation times."
+      },
+      "3": {
+        "title": "Global coverage",
+        "description": "We deliver cargo to any location in the world, including hard-to-reach regions."
+      },
+      "4": {
+        "title": "24/7 support and personal manager",
+        "description": "Round-the-clock support and a dedicated manager accompany your cargo at every stage."
+      },
+      "5": {
+        "title": "Customs support and brokerage",
+        "description": "Professional processing of customs documents to avoid delays and border issues."
+      },
+      "6": {
+        "title": "Cost optimization",
+        "description": "We choose the most cost-effective transport solutions to minimize your expenses."
+      }
+    }
+  },
+  "workflow": {
+    "title": "How do we work?",
+    "steps": {
+      "1": {
+        "title": "Consolidated cargo transportation",
+        "description": "We deliver small and valuable cargo across Ukraine and globally, ensuring safety and integrity."
+      },
+      "2": {
+        "title": "Cost calculation",
+        "description": "Based on your data, we build the optimal route and provide an accurate service cost estimate."
+      },
+      "3": {
+        "title": "Scheduling and customs",
+        "description": "We coordinate loading times and ensure your cargo's customs documentation is complete."
+      },
+      "4": {
+        "title": "Shipping",
+        "description": "Your cargo departs along the agreed route."
+      },
+      "5": {
+        "title": "Unloading",
+        "description": "We perform unloading at the specified location."
+      },
+      "6": {
+        "title": "Sending original documents",
+        "description": "We send all original documents to complete the process."
+      }
+    }
+  },
+  "about": {
+    "title": "BLACK PORT COMPANY",
+    "subtitle": "Your reliable partner in international logistics",
+    "description": "We are a logistics company with global coverage, offering full-service solutions for transporting all types of cargo.",
+    "experience": "Over 7 years of experience in international logistics.",
+    "coverage": "Global coverage with delivery to 60+ countries.",
+    "clients": "More than 400 clients have entrusted us with their cargo."
+  },
+  "clients": {
+    "title": "Our clients and partners",
+    "description": "Our clients include large manufacturers, factories, trading companies, and logistics departments across various industries."
+  },
+  "contacts": {
+    "title": "Contact us",
+    "phone1": "+38(067) 777-77-77",
+    "phone2": "+38(096) 666-77-66",
+    "email": "info@blackport.com"
+  },
+  "orderCall": "Request a call"
+}

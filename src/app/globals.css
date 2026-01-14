@@ -1,0 +1,205 @@
+@import 'tailwindcss';
+
+:root {
+  --background1: #ffffff;
+  --background2: #fafafa;
+  --background3: #180408;
+  --background4: #f5f5f5;
+
+  --foreground: #180408;
+  --foreground2: #ffffff;
+
+  --foreground-muted: #aaaaaa;
+  --foreground-muted2: #dbdbdb;
+  --foreground-muted3: #f3f3f3;
+  --foreground-muted4: #dddddd;
+
+  --red: #8f1b1e;
+  --red2: #cc262b;
+  --gradient-dark: linear-gradient(180deg, #101010 0%, #2b2b2b 100%);
+
+  --scrollbar-main: var(--red);
+  --scrollbar-bg: #dddddd;
+}
+
+.dark {
+  --background1: #101010;
+  --background2: #101010;
+  --background3: #180408;
+  --background4: #363636;
+
+  --foreground: #ffffff;
+  --foreground2: #180408;
+
+  --foreground-muted: #aaaaaa;
+  --foreground-muted2: #dbdbdb;
+  --foreground-muted3: #f3f3f3;
+  --foreground-muted4: #dddddd;
+
+  --red: #8f1b1e;
+  --red2: #cc262b;
+
+  --scrollbar-main: #ffffff;
+  --scrollbar-bg: #282828;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-background1: var(--background1);
+  --color-background2: var(--background2);
+  --color-background3: var(--background3);
+  --color-background4: var(--background4);
+
+  --color-foreground: var(--foreground);
+  --color-foreground2: var(--foreground2);
+
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-muted2: var(--foreground-muted2);
+  --color-foreground-muted3: var(--foreground-muted3);
+  --color-foreground-muted4: var(--foreground-muted4);
+
+  --color-red: var(--red);
+  --color-red2: var(--red2);
+
+  --font-cormorant: 'Cormorant SC', serif;
+  --font-gotham: 'Gotham', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background2);
+  color: var(--foreground);
+}
+
+.animated-appear {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 1s, transform 1s ease;
+}
+
+.animated-appear-left {
+  opacity: 0;
+  transform: translateX(-25px);
+  transition: opacity 1s, transform 1s ease;
+}
+
+.animated-appear-right {
+  opacity: 0;
+  transform: translateX(25px);
+  transition: opacity 1s, transform 1s ease;
+}
+
+.animated-appear.open, .animated-appear-right.open, .animated-appear-left.open {
+  opacity: 1;
+  transform: translate(0);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-bg);
+  border-radius: 555px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-main);
+  border-radius: 555px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+}
+
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamBlack.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamUltra.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamBold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamMedium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamBook.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamLight.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamXLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url('/fonts/GothamThin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cormorant SC';
+  src: url('/fonts/CormorantSCBold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cormorant SC';
+  src: url('/fonts/CormorantSCSemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cormorant SC';
+  src: url('/fonts/CormorantSCMedium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cormorant SC';
+  src: url('/fonts/CormorantSCRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cormorant SC';
+  src: url('/fonts/CormorantSCLight.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
